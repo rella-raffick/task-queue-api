@@ -1,6 +1,6 @@
 # Task Queue API
 
-A production-grade concurrent task processing system built in Go. This API provides REST endpoints to submit tasks and manages their processing through a worker pool that handles multiple tasks in parallel.
+A concurrent task processing system built in Go. This API provides REST endpoints to submit tasks and manages their processing through a worker pool that handles multiple tasks in parallel.
 
 ## Features
 
